@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@200;300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Montserrat", "Inter", sans-serif;
+  
+  /* Luxury gold and champagne brand color palette */
+  --color-gold-50: #FFFDF9;
+  --color-gold-100: #FFF6E0;
+  --color-gold-200: #F7DE9B;
+  --color-gold-300: #E7C165;
+  --color-gold-400: #DCA73E;
+  --color-gold-500: #D4AF37; /* Brand Gold Accent - Metallic Gold */
+  --color-gold-600: #B89222;
+  --color-gold-700: #937315;
+  --color-gold-800: #6C530C;
+  --color-gold-900: #483706;
+  --color-gold-950: #241B01;
+
+  --color-champagne-light: #FFFBF5;
+  --color-champagne-dark: #120F09;
+}
+
+@utility text-gold-gradient {
+  background: linear-gradient(135deg, #FFF4D1 0%, #F6DE9A 35%, #D4AF37 70%, #9F7E1B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@utility text-gold-light-gradient {
+  background: linear-gradient(135deg, #FFFDF5 0%, #F3D990 50%, #D4AF37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@utility bg-gold-gradient {
+  background: linear-gradient(135deg, #FFF8E7 0%, #ECD080 45%, #D4AF37 85%, #A3811D 100%);
+}
+
+@utility border-gold-gradient {
+  border-image: linear-gradient(135deg, #FFFDF5 0%, #D4AF37 50%, #907216 100%) 1;
+}
+
+@utility glow-gold {
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.22);
+}
+
+@utility glow-gold-lg {
+  box-shadow: 0 0 55px rgba(212, 175, 55, 0.38);
+}
+
+@utility bg-marble-overlay {
+  background-image: radial-gradient(circle at 60% 40%, rgba(20, 17, 12, 0) 10%, #080705 90%);
+}
+
+/* Custom scrollbar to keep layout premium */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080705;
+}
+::-webkit-scrollbar-thumb {
+  background: #2D271A;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B88E2F;
+}

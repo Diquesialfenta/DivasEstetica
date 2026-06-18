@@ -1,0 +1,6 @@
+{
+  "name": "DIVAS Estética Integral",
+  "description": "Centro de Estética Integral premium en Arequipa. Tratamientos de alta gama: HIFU, exosomas, PRP, enzimas, Pink Glow y limpieza facial profunda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
